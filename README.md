@@ -23,31 +23,31 @@ them into a DuckDB warehouse, rebuilds a tested dbt star schema, and republishes
 Rewritten automatically after every daily run.
 
 <!-- RESULTS:START -->
-_Data through Dec 18, 2026 · requests created Dec 12, 2025 – Dec 11, 2026 · 5,044,640 requests in the warehouse_
+_Data through Dec 19, 2026 · requests created Dec 13, 2025 – Dec 12, 2026 · 5,046,882 requests in the warehouse_
 
 | Metric | Last 12 months | vs. prior 12 months |
 |---|---|---|
-| Service requests | 809,219 | +11.0% |
+| Service requests | 808,557 | +10.8% |
 | Median time to close | 3.0 days | |
 | Closed within 7 days | 56.3% | -2.5 pts |
-| Open right now | 138,417 (120,340 older than 30 days) | |
+| Open right now | 138,620 (120,505 older than 30 days) | |
 
-_Service work only: duplicates, information-only calls and 5 request types the city closes on receipt (525,744 requests in the window, e.g. complaints that are only logged) are excluded from these metrics._
+_Service work only: duplicates, information-only calls and 5 request types the city closes on receipt (525,400 requests in the window, e.g. complaints that are only logged) are excluded from these metrics._
 
 | Department | Requests | Median days to close | Closed within 7 days | Open now |
 |---|---|---|---|---|
-| Streets and Sanitation | 483,621 | 3.0 | 59% | 59,421 |
-| CDOT - Department of Transportation | 158,911 | 3.1 | 57% | 28,782 |
-| DWM - Department of Water Management | 66,246 | 1.8 | 49% | 36,464 |
-| DOB - Buildings | 42,107 | 22.9 | 22% | 10,920 |
-| Animal Care and Control | 23,770 | 0.9 | 83% | 172 |
-| Outside Agencies | 13,505 | 0.1 | 91% | 422 |
-| BACP - Business Affairs and Consumer Protection | 12,087 | 27.1 | 20% | 1,961 |
-| City Clerk's Office | 4,670 | 3.9 | 67% | 88 |
+| Streets and Sanitation | 483,341 | 3.0 | 59% | 59,628 |
+| CDOT - Department of Transportation | 158,569 | 3.0 | 57% | 28,689 |
+| DWM - Department of Water Management | 66,195 | 1.8 | 49% | 36,548 |
+| DOB - Buildings | 42,087 | 22.9 | 22% | 10,979 |
+| Animal Care and Control | 23,770 | 0.9 | 83% | 152 |
+| Outside Agencies | 13,548 | 0.1 | 91% | 421 |
+| BACP - Business Affairs and Consumer Protection | 12,081 | 27.2 | 20% | 1,935 |
+| City Clerk's Office | 4,668 | 3.9 | 67% | 74 |
 
 **Neighborhood equity:** across 77 community areas, the slowest is East Garfield Park, where requests take 1.41× the typical time to close for the same request types; the fastest is Armour Square at 0.68×.
 
-**Latest run:** 16 dbt models, 71 data tests and 3 unit tests: 72 passed, 2 warnings, 0 failed · source freshness: pass · 2026-12-18 16:53 UTC
+**Latest run:** 16 dbt models, 71 data tests and 3 unit tests: 72 passed, 2 warnings, 0 failed · source freshness: pass · 2026-12-19 16:00 UTC
 <!-- RESULTS:END -->
 
 ## Explore it yourself
